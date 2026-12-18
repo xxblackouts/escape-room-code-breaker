@@ -70,14 +70,16 @@ Developed as part of the Computer Organization and Assembly Language (COAL) Lab,
 - Optimize console graphics and drawing performance.
   ## Screenshots
 
+## Screenshots
+
 ### Riddle Lock
-![Riddle Lock](screenshots/riddle.png)
+![Riddle Lock](Riddle%20Lock.png)
 
 ### Number Puzzle
-![Number Puzzle](screenshots/number-puzzle.png)
+![Number Puzzle](Number%20Puzzle.png)
 
 ### Word Scramble
-![Word Scramble](screenshots/word-scramble.png)
+![Word Scramble](Word%20Scramble.png)
 
 ### Winning Screen
-![Winning Screen](screenshots/winning-screen.png)
+![Winning Screen](Winning%20Screen.png)
