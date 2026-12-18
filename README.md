@@ -68,3 +68,16 @@ Developed as part of the Computer Organization and Assembly Language (COAL) Lab,
 - Implement randomized word scrambling.
 - Improve input validation.
 - Optimize console graphics and drawing performance.
+  ## Screenshots
+
+### Riddle Lock
+![Riddle Lock](screenshots/riddle.png)
+
+### Number Puzzle
+![Number Puzzle](screenshots/number-puzzle.png)
+
+### Word Scramble
+![Word Scramble](screenshots/word-scramble.png)
+
+### Winning Screen
+![Winning Screen](screenshots/winning-screen.png)
